@@ -1,0 +1,16 @@
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.Form1.resources
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.csproj.GenerateResource.cache
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.AssemblyInfoInputs.cache
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.AssemblyInfo.cs
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.csproj.CoreCompileInputs.cache
+D:\Project\FileMigration\bin\Debug\net8.0-windows\FileMigration.exe
+D:\Project\FileMigration\bin\Debug\net8.0-windows\FileMigration.deps.json
+D:\Project\FileMigration\bin\Debug\net8.0-windows\FileMigration.runtimeconfig.json
+D:\Project\FileMigration\bin\Debug\net8.0-windows\FileMigration.dll
+D:\Project\FileMigration\bin\Debug\net8.0-windows\FileMigration.pdb
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.dll
+D:\Project\FileMigration\obj\Debug\net8.0-windows\refint\FileMigration.dll
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.pdb
+D:\Project\FileMigration\obj\Debug\net8.0-windows\FileMigration.genruntimeconfig.cache
+D:\Project\FileMigration\obj\Debug\net8.0-windows\ref\FileMigration.dll
